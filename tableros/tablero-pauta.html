@@ -4,173 +4,170 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex, nofollow">
-<title>Genius Bet | Tablero de pauta</title>
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap">
-<link rel="stylesheet" href="../assets/css/adcom-tokens.css">
+<title>Pauta Genius Bet · Adcom</title>
+<link rel="icon" type="image/png" href="../assets/favicon-adcom.png">
+<link rel="apple-touch-icon" href="../assets/ds/logos/apple-touch-icon.png">
+<link rel="stylesheet" href="../assets/ds/fonts.css">
+<link rel="stylesheet" href="../assets/ds/tokens.css">
+<link rel="stylesheet" href="../assets/ds/bundle.css">
+<link rel="stylesheet" href="../assets/ds/adcom-dash.css">
 <script src="https://cdnjs.cloudflare.com/ajax/libs/PapaParse/5.4.1/papaparse.min.js"></script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.0/chart.umd.min.js"></script>
-<link rel="icon" type="image/png" href="data:image/png;base64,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">
 <style>
-*{box-sizing:border-box;margin:0;padding:0}
-body{font-family:'Poppins',sans-serif;background:var(--ground);color:var(--fg);min-height:100vh;overflow-x:hidden;font-size:13px}
-.shell{position:fixed;inset:0 auto 0 0;width:210px;background:var(--shell-bg);color:var(--shell-fg);display:flex;flex-direction:column;padding:18px 12px;z-index:60}
-.brand{font-weight:700;font-size:14px;display:flex;align-items:center;gap:8px;padding:0 8px 16px;border-bottom:1px solid var(--shell-rule);margin-bottom:12px}
-.brand i{width:10px;height:10px;background:var(--accent);display:inline-block}
-.brand small{display:block;font-weight:400;font-size:11px;color:var(--shell-fg-muted)}
-.nav a{display:block;padding:9px 10px;border-radius:var(--radius-sm,8px);color:var(--shell-fg-muted);text-decoration:none;font-weight:500;cursor:pointer;margin-bottom:2px}
-.nav a:hover{background:var(--shell-active);color:var(--shell-fg)}
-.nav a.on{background:var(--shell-active);color:var(--shell-fg);box-shadow:inset 3px 0 0 var(--accent)}
-.shell .foot{margin-top:auto;font-size:11px;color:var(--shell-fg-muted);padding:8px}
-.main{margin-left:210px;min-width:0}
-.topbar{background:var(--raised);border-bottom:1px solid var(--rule);padding:10px 22px;position:sticky;top:0;z-index:50;display:flex;flex-wrap:wrap;gap:10px;align-items:center}
-.topbar h1{font-size:13px;font-weight:700;margin-right:6px}
-.sep{width:1px;height:18px;background:var(--rule)}
-.fg{display:flex;align-items:center;gap:5px}
-.fl{color:var(--fg-secondary);font-weight:500;white-space:nowrap}
-input[type=date],select{font:inherit;font-size:12px;padding:5px 8px;border:1px solid var(--rule);border-radius:var(--radius-sm,8px);background:var(--raised);color:var(--fg)}
-.qb{font:inherit;font-size:12px;font-weight:500;padding:4px 10px;border:1px solid var(--rule);background:var(--raised);border-radius:999px;cursor:pointer;color:var(--fg-secondary)}
-.qb:hover{border-color:var(--fg);color:var(--fg)} .qb.on{background:var(--fg);color:var(--ground);border-color:var(--fg)}
-.upd{margin-left:auto;color:var(--fg-muted);font-size:12px}
-.content{padding:18px 22px 60px;max-width:1500px}
+/* Solo lo propio de este tablero; el resto viene de assets/ds */
 .view{display:none} .view.on{display:block}
-.aviso{background:var(--raised);border:1px solid var(--rule);border-left:3px solid var(--accent);border-radius:var(--radius-sm,8px);padding:9px 12px;margin-bottom:14px;color:var(--fg-secondary);font-size:12px}
-.aviso b{color:var(--fg)}
-.sec{font-size:13px;font-weight:700;margin:20px 0 10px;display:flex;align-items:center;gap:8px}
-.sec:before{content:"";width:3px;height:13px;background:var(--accent)}
-.sec small{font-weight:400;color:var(--fg-muted);font-size:12px}
-.tag{font-size:10px;font-weight:700;letter-spacing:.04em;text-transform:uppercase;background:var(--sunken);color:var(--fg-secondary);padding:2px 7px;border-radius:999px}
-.tag.pend{background:var(--accent);color:var(--accent-ink)}
-.card{background:var(--raised);border:1px solid var(--rule);border-radius:var(--radius,12px)}
-.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px}
-.kpi{padding:13px 14px}
-.kpi .l{font-size:12px;color:var(--fg-secondary);font-weight:600;margin-bottom:3px}
-.kpi .v{font-size:21px;font-weight:700;font-variant-numeric:tabular-nums;line-height:1.15}
-.kpi .s{font-size:11.5px;color:var(--fg-muted);margin-top:3px}
-.d-pos{color:var(--pos);font-weight:600} .d-neg{color:var(--neg);font-weight:600}
-.grid2{display:grid;grid-template-columns:1fr 1fr;gap:12px} .grid3{display:grid;grid-template-columns:2fr 1fr;gap:12px}
-@media(max-width:1100px){.grid2,.grid3{grid-template-columns:1fr}}
-@media(max-width:800px){.shell{position:static;width:auto;flex-direction:row;flex-wrap:wrap;padding:10px}.brand{border:0;padding:0 8px;margin:0}.shell .foot{display:none}.main{margin-left:0}.nav{display:flex;flex-wrap:wrap}}
-.chart{padding:12px 14px} .chart h3,.tbl h3{font-size:12px;font-weight:600;color:var(--fg-secondary);margin-bottom:8px}
-.chart .box{position:relative;height:260px}
-.tbl{padding:12px 14px;overflow-x:auto}
-table{border-collapse:collapse;width:100%;font-variant-numeric:tabular-nums}
-th{font-size:11px;font-weight:600;color:var(--fg-muted);text-align:right;padding:6px 8px;border-bottom:1px solid var(--rule);white-space:nowrap}
-td{padding:7px 8px;text-align:right;border-bottom:1px solid var(--rule);white-space:nowrap}
-th:first-child,td:first-child{text-align:left} td.n{white-space:normal;max-width:300px}
-tr.tot td{font-weight:700;border-top:1px solid var(--rule-strong);border-bottom:0}
-tr.parcial td{color:var(--fg-muted)}
-.heat{background:linear-gradient(90deg,var(--accent) var(--p,0%),transparent var(--p,0%))}
-.badge{font-size:10px;font-weight:700;padding:2px 7px;border-radius:999px;background:var(--sunken);color:var(--fg-secondary);white-space:nowrap}
-.badge.act{background:#d9efe1;color:var(--pos)} .badge.rev{background:#f7dad7;color:var(--neg)} .badge.esc{background:#d9efe1;color:var(--pos)} .badge.ref{background:var(--accent);color:var(--accent-ink)}
-.ads{display:grid;grid-template-columns:repeat(auto-fill,minmax(236px,1fr));gap:12px}
-.ad{padding:10px;display:flex;flex-direction:column;gap:7px}
-.ad .nm{font-weight:600;font-size:12px;word-break:break-word}
-.ad .cp{font-size:11px;color:var(--fg-muted);word-break:break-word}
-.ad .pv{position:relative;background:var(--sunken);border-radius:8px;overflow:hidden;aspect-ratio:1/1;display:flex;align-items:center;justify-content:center}
-.ad .pv img{width:100%;height:100%;object-fit:cover}
-.ad .pv.on{aspect-ratio:auto;height:610px;background:#fff} .ad .pv iframe{border:0;width:100%;height:610px;max-width:320px}
-.ad .play{position:absolute;bottom:8px;left:8px;right:8px;font:inherit;font-size:12px;font-weight:600;padding:6px;border:0;border-radius:8px;background:var(--fg);color:var(--ground);cursor:pointer}
-.ad .m{display:grid;grid-template-columns:1fr 1fr;gap:4px 8px;font-size:11.5px}
-.ad .m span{color:var(--fg-muted)} .ad .m b{display:block;font-size:13px;font-variant-numeric:tabular-nums}
-.ad .tx{font-size:11px;color:var(--fg-secondary);display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
-.vacio{padding:26px;text-align:center;color:var(--fg-muted)}
-.placeholder{padding:18px 16px;border:1px dashed var(--rule-strong);border-radius:12px;color:var(--fg-secondary);background:transparent}
-.placeholder b{color:var(--fg)}
-#carga{position:fixed;inset:0;background:var(--ground);z-index:100;display:flex;align-items:center;justify-content:center;font-weight:600;color:var(--fg-secondary)}
+.rail-nav a{cursor:pointer}
+.aviso{font-size:13px;color:var(--tinta-secundaria);border-left:1px solid var(--sumi);padding:2px 0 2px 14px;margin-top:var(--space-8);max-width:880px}
+.aviso b{color:var(--sumi);font-weight:500}
+.vista-top{padding-top:var(--space-8)}
+.sec-note .t-mute,.aviso .t-mute{color:var(--txt-suave)}
+.d-pos{color:var(--est-ok);font-weight:500} .d-neg{color:var(--est-mal);font-weight:500}
+/* tablas: números a la derecha, primera columna a la izquierda */
+.tscroll thead th:not(:first-child),.tscroll tbody td:not(:first-child){text-align:right}
+.tscroll td.n{white-space:normal;min-width:220px;max-width:340px;text-align:left!important}
+.tscroll tr.tot td{font-weight:500;color:var(--sumi);background:var(--washi);border-top:1px solid var(--sumi)}
+.tscroll tr.parcial td{color:var(--txt-suave)}
+.tscroll td.heat{background:linear-gradient(90deg,rgba(20,20,20,.09) var(--p,0%),transparent var(--p,0%))}
+.tscroll td .sub{display:block;font-size:12px;color:var(--txt-suave)}
+.vacio{padding:28px;text-align:center;color:var(--txt-suave)}
+/* etiquetas tipo Notion */
+.tag,.badge{display:inline-block;font-size:12px;font-weight:500;line-height:1.5;padding:1px 8px;border-radius:4px;background:var(--tg-gris-bg);color:var(--tg-gris);white-space:nowrap}
+.tag.pend,.badge.ref{background:var(--tg-amarillo-bg);color:var(--tg-amarillo)}
+.badge.act,.badge.esc{background:var(--tg-verde-bg);color:var(--tg-verde)}
+.badge.rev{background:var(--tg-rojo-bg);color:var(--tg-rojo)}
+.badge.azul{background:var(--tg-azul-bg);color:var(--tg-azul)}
+.placeholder{border:1px dashed var(--piedra-borde);border-radius:6px;padding:20px 22px;color:var(--tinta-secundaria);font-size:14px;max-width:880px}
+.placeholder b{color:var(--sumi);font-weight:500}
+.filtros-vista{display:flex;flex-wrap:wrap;gap:10px 16px;align-items:center;margin-bottom:var(--space-6)}
+.filtros-vista .cuenta{margin-left:auto;font-size:13px;color:var(--txt-suave)}
+.chart-wrap.h{height:300px}
+/* tarjetas de anuncio */
+.ads{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:var(--space-4)}
+.ad{display:flex;flex-direction:column;background:var(--papel);border:1px solid var(--piedra);border-radius:var(--radius-card);overflow:hidden}
+.ad .pv{all:unset;box-sizing:border-box;display:flex;align-items:center;justify-content:center;position:relative;aspect-ratio:1/1;background:var(--washi);border-bottom:1px solid var(--piedra);cursor:pointer;overflow:hidden}
+.ad .pv img{width:100%;height:100%;object-fit:contain;display:block}
+.ad .pv:focus-visible{outline:2px solid var(--sumi);outline-offset:-2px}
+.ad .pv .ver{position:absolute;right:10px;bottom:10px;font-size:13px;font-weight:500;min-height:32px;display:inline-flex;align-items:center;padding:0 14px;border-radius:var(--radius-pill);background:var(--lima);color:var(--sumi)}
+.ad .pv .nada{font-size:13px;color:var(--txt-suave);padding:0 16px;text-align:center}
+.ad .cu{padding:14px 16px 16px;display:flex;flex-direction:column;gap:10px;flex:1}
+.ad .tgs{display:flex;gap:6px;flex-wrap:wrap}
+.ad .nm{font-weight:500;font-size:14px;line-height:1.3;overflow-wrap:anywhere;color:var(--sumi)}
+.ad .cp{font-size:12px;color:var(--txt-suave);word-break:break-word;margin-top:-6px}
+.ad .m{display:grid;grid-template-columns:1fr 1fr;gap:8px 12px;border-top:1px solid var(--piedra);padding-top:10px}
+.ad .m span{display:block;font-size:12px;color:var(--txt-suave)}
+.ad .m b{display:block;font-size:15px;font-weight:500;font-variant-numeric:tabular-nums}
+.ad .tx{font-size:13px;color:var(--tinta-secundaria);display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.mas{display:flex;justify-content:center;margin-top:var(--space-6)}
+/* ventana del preview: tamaño nativo de Meta (feed móvil), centrada, sin recortes */
+dialog#pvm{border:1px solid var(--piedra);border-radius:6px;padding:0;background:var(--papel);color:var(--sumi);width:min(380px,calc(100vw - 24px));max-height:calc(100vh - 24px);overflow:hidden}
+dialog#pvm::backdrop{background:rgba(20,20,20,.55)}
+#pvm .h{display:flex;align-items:flex-start;gap:12px;padding:14px 16px;border-bottom:1px solid var(--piedra)}
+#pvm .h div{flex:1;min-width:0}
+#pvm .h b{display:block;font-weight:500;font-size:14px;overflow-wrap:anywhere}
+#pvm .h small{display:block;font-size:12px;color:var(--txt-suave);word-break:break-word}
+#pvm .x{font:inherit;font-size:14px;min-height:40px;padding:0 16px;border-radius:var(--radius-pill);border:1px solid var(--piedra-borde);background:transparent;color:var(--sumi);cursor:pointer}
+#pvm .x:hover{border-color:var(--sumi)}
+#pvm .cuerpo{position:relative;height:min(660px,calc(100vh - 150px));overflow:auto;background:#fff;display:flex;justify-content:center}
+#pvm iframe{border:0;width:340px;height:100%;min-height:560px;display:block;background:#fff}
+#pvm .carga{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;font-size:13px;color:var(--txt-suave);pointer-events:none}
+#pvm .pie{display:flex;gap:16px;flex-wrap:wrap;padding:12px 16px;border-top:1px solid var(--piedra);font-size:13px}
+@media(max-width:960px){.chart-wrap.h{height:240px}.ads{grid-template-columns:repeat(auto-fill,minmax(200px,1fr))}}
 </style>
 </head>
-<body>
-<div id="carga">Cargando datos de la hoja…</div>
-<aside class="shell">
-  <div class="brand"><i></i><div>Genius Bet<small>Tablero de pauta · El Salvador</small></div></div>
-  <nav class="nav" id="nav">
-    <a data-v="general" class="on">General</a>
-    <a data-v="registros">Registros y FTD</a>
-    <a data-v="apuestas">Apuestas</a>
-    <a data-v="anuncios">Anuncios</a>
-    <a data-v="optim">Optimización</a>
-  </nav>
-  <div class="foot">Boceto v0 · datos en vivo de la hoja de fuente</div>
+<body class="dash ad-root">
+<div id="loading"><div class="ld-logo"><img src="../assets/ds/logos/adcom-mark.png" alt="Adcom"></div><div class="spinner" aria-hidden="true"></div><div id="ld-msg" role="status">Cargando datos…</div></div>
+<div class="shell">
+<aside class="rail" id="rail" aria-label="Navegación del tablero">
+  <a class="rail-brand" href="../index.html" aria-label="Adcom, inicio"><img src="../assets/ds/logos/adcom-mark.png" alt="Adcom"></a>
+  <div class="rail-client"><small>Cliente</small><strong>Genius Bet · El Salvador</strong></div>
+  <nav class="rail-nav" id="nav"><small>Secciones</small>
+    <a role="button" tabindex="0" data-v="general" class="active">General</a><a role="button" tabindex="0" data-v="registros">Registros y FTD</a><a role="button" tabindex="0" data-v="apuestas">Apuestas</a><a role="button" tabindex="0" data-v="anuncios">Anuncios</a><a role="button" tabindex="0" data-v="optim">Optimización</a></nav>
+  <div class="rail-foot"><span id="upd"></span><button class="tbtn" id="btnRecargar" type="button">Actualizar datos</button></div>
 </aside>
+<div class="col">
+<header class="topbar"><div class="in">
+  <div class="tb-row"><button class="tbtn menu-btn" id="menu-btn" type="button" aria-expanded="false" aria-controls="rail">Menú</button><button class="tbtn menu-btn" id="filtros-btn" type="button" aria-expanded="false" aria-controls="filtros-wrap">Periodo</button>
+    <div id="quick" class="fg"><button class="qbtn" data-q="mes">Este mes</button><button class="qbtn" data-q="mesant">Mes pasado</button><button class="qbtn" data-q="7">7 días</button><button class="qbtn" data-q="30">30 días</button><button class="qbtn" data-q="todo">Todo</button></div><span class="f-sep"></span>
+    <div class="fg fecha"><label class="fl" for="d1">Desde</label><input type="date" id="d1"></div>
+    <div class="fg fecha"><label class="fl" for="d2">Hasta</label><input type="date" id="d2"></div></div>
+  <div class="tb-row filtros" id="filtros-wrap"></div>
+</div></header>
+<main class="in">
 
-<div class="main">
-  <div class="topbar">
-    <h1>Periodo</h1>
-    <div class="fg"><input type="date" id="d1"><span class="fl">a</span><input type="date" id="d2"></div>
-    <button class="qb" data-q="mes">Este mes</button><button class="qb" data-q="mesant">Mes pasado</button>
-    <button class="qb" data-q="7">7 días</button><button class="qb" data-q="30">30 días</button><button class="qb" data-q="todo">Todo</button>
-    <span class="upd" id="upd"></span>
-  </div>
-  <div class="content">
-
-  <section class="view on" id="v-general">
+  <section class="view on vista-top" id="v-general">
+    <div class="stats-row" id="kpis"></div>
     <div class="aviso" id="avisoDatos"></div>
-    <div class="kpis" id="kpis"></div>
-    <div class="sec">Inversión, registros y FTD por día <small>registros por fecha de registro · FTD por fecha del FTD</small></div>
-    <div class="card chart"><div class="box"><canvas id="chDia"></canvas></div></div>
-    <div class="grid3">
-      <div>
-        <div class="sec">Inversión contra presupuesto por mes</div>
-        <div class="card tbl" id="tPres"></div>
-      </div>
-      <div>
-        <div class="sec">FTD por UTM <small>según fecha del FTD</small></div>
-        <div class="card tbl" id="tUtm"></div>
-      </div>
-    </div>
-    <div class="sec">Desglose por etapa <small>Meta, datos del pixel</small></div>
-    <div class="card tbl" id="tEtapa"></div>
+    <section class="sec"><div class="sec-h"><h2>Inversión, registros y FTD por día</h2><p class="sec-note">Registros por fecha de registro y FTD por fecha del FTD. Dos gráficas porque no se miden en la misma escala.</p></div>
+      <div class="charts-2">
+        <div class="card chart-card"><div class="chart-cap"><b>Inversión Meta (US$)</b></div><div class="chart-wrap"><canvas id="chInv" data-label="Inversión diaria en Meta"></canvas></div></div>
+        <div class="card chart-card"><div class="chart-cap"><b>Registros y FTD</b></div><div class="chart-wrap"><canvas id="chReg" data-label="Registros y FTD por día"></canvas></div></div>
+      </div></section>
+    <section class="sec"><div class="sec-h"><h2>Inversión contra presupuesto por mes</h2></div>
+      <div class="card tcard"><div class="tscroll" id="tPres"></div></div></section>
+    <section class="sec"><div class="sec-h"><h2>FTD por UTM</h2><p class="sec-note">Según fecha del FTD.</p></div>
+      <div class="card tcard"><div class="tscroll" id="tUtm"></div></div></section>
+    <section class="sec"><div class="sec-h"><h2>Desglose por etapa</h2><p class="sec-note">Meta, datos del pixel.</p></div>
+      <div class="card tcard"><div class="tscroll" id="tEtapa"></div></div></section>
   </section>
 
-  <section class="view" id="v-registros">
-    <div class="aviso" id="avisoReg"></div>
-    <div class="sec">Registros y FTD por mes <small>cada uno por su propia fecha: el FTD de un mes puede venir de registros de meses anteriores</small></div>
-    <div class="card tbl" id="tMes"></div>
-    <div class="sec">Cohortes: ¿cuándo hacen el FTD los registrados de cada mes? <small>cuenta de usuarios por mes de registro y mes del FTD</small></div>
-    <div class="card tbl" id="tCohorte"></div>
-    <div class="sec">Campañas de registro</div>
-    <div class="card tbl" id="tCampReg"></div>
-    <div class="sec">Anuncios de registro <small>con más inversión en el periodo</small></div>
-    <div class="ads" id="adsReg"></div>
+  <section class="view vista-top" id="v-registros">
+    <div class="aviso" id="avisoReg" style="margin-top:0"></div>
+    <section class="sec"><div class="sec-h"><h2>Registros y FTD por mes</h2><p class="sec-note">Cada uno por su propia fecha: el FTD de un mes puede venir de registros de meses anteriores.</p></div>
+      <div class="card tcard"><div class="tscroll" id="tMes"></div></div></section>
+    <section class="sec"><div class="sec-h"><h2>Cohortes: cuándo hacen el FTD los registrados de cada mes</h2><p class="sec-note">Cuenta de usuarios por mes de registro y mes del FTD. El detalle en días llega con la pestaña agregada.</p></div>
+      <div class="card tcard"><div class="tscroll" id="tCohorte"></div></div></section>
+    <section class="sec"><div class="sec-h"><h2>Campañas de registro</h2></div>
+      <div class="card tcard"><div class="tscroll" id="tCampReg"></div></div></section>
+    <section class="sec"><div class="sec-h"><h2>Anuncios de registro</h2><p class="sec-note">Los de más inversión en el periodo.</p></div>
+      <div class="ads" id="adsReg"></div></section>
   </section>
 
-  <section class="view" id="v-apuestas">
-    <div class="sec">Campañas de apuesta</div>
-    <div class="card tbl" id="tCampAp"></div>
-    <div class="sec">Stake, pago y GGR por producto <span class="tag pend">Pendiente</span></div>
-    <div class="placeholder"><b>Falta la pestaña agregada.</b> En STAKE los importes vienen mezclados (algunos como texto «$6,15», otros como número, y los de Sportbook en noviembre vienen vacíos), así que no se pueden sumar directo desde el tablero. El Apps Script va a armar una pestaña por día y producto con stake, pago, GGR y número de apuestas, y de ahí sale: GGR atribuido, retorno real sobre la inversión y concentración del stake (solo porcentaje, nunca por persona).</div>
-    <div class="sec">Anuncios de apuesta <small>con más inversión en el periodo</small></div>
-    <div class="ads" id="adsAp"></div>
+  <section class="view vista-top" id="v-apuestas">
+    <section class="sec" style="padding-top:0"><div class="sec-h"><h2>Campañas de apuesta</h2></div>
+      <div class="card tcard"><div class="tscroll" id="tCampAp"></div></div></section>
+    <section class="sec"><div class="sec-h"><h2>Stake, pago y GGR por producto <span class="tag pend">Pendiente</span></h2></div>
+      <div class="placeholder"><b>Falta la pestaña agregada.</b> En STAKE los importes vienen mezclados (algunos como texto «$6,15», otros como número, y los de Sportbook en noviembre vienen vacíos), así que no se pueden sumar directo desde el tablero. El Apps Script va a armar una pestaña por día y producto con stake, pago, GGR y número de apuestas, y de ahí sale: GGR atribuido, retorno real sobre la inversión y concentración del stake (solo porcentaje, nunca por persona).</div></section>
+    <section class="sec"><div class="sec-h"><h2>Anuncios de apuesta</h2><p class="sec-note">Los de más inversión en el periodo.</p></div>
+      <div class="ads" id="adsAp"></div></section>
   </section>
 
-  <section class="view" id="v-anuncios">
-    <div class="topbar" style="position:static;border:1px solid var(--rule);border-radius:12px;margin-bottom:14px">
-      <div class="fg"><span class="fl">Estado</span><select id="fEst"><option value="act">Activos</option><option value="gasto" selected>Con gasto en el periodo</option><option value="todos">Todos</option></select></div>
-      <div class="fg"><span class="fl">Etapa</span><select id="fEtapa"></select></div>
-      <div class="fg"><span class="fl">Ordenar</span><select id="fOrd"><option value="inv">Inversión</option><option value="res">Resultados</option><option value="ctr">CTR</option><option value="nuevo">Más nuevos</option></select></div>
-      <span class="upd" id="nAds"></span>
+  <section class="view vista-top" id="v-anuncios">
+    <div class="filtros-vista">
+      <div class="fg"><label class="fl" for="fEst">Estado</label><select id="fEst"><option value="act">Activos</option><option value="gasto" selected>Con gasto en el periodo</option><option value="todos">Todos</option></select></div>
+      <div class="fg"><label class="fl" for="fEtapa">Etapa</label><select id="fEtapa"></select></div>
+      <div class="fg"><label class="fl" for="fOrd">Ordenar</label><select id="fOrd"><option value="inv">Inversión</option><option value="res">Resultados</option><option value="ctr">CTR</option><option value="nuevo">Más nuevos</option></select></div>
+      <span class="cuenta" id="nAds"></span>
     </div>
     <div class="ads" id="adsAll"></div>
+    <div class="mas" id="masAds"></div>
   </section>
 
-  <section class="view" id="v-optim">
-    <div class="aviso">Reglas de revisión sobre el periodo elegido. Son sugerencias para decidir, no cambios en la cuenta. Costo por resultado: costo por registro en campañas de registro, costo por apuesta en las de apuesta.</div>
-    <div class="sec">Ritmo del mes</div>
-    <div class="card tbl" id="tRitmo"></div>
-    <div class="sec">Anuncios para revisar o apagar <small>gastaron al menos US$ 40 y su costo supera 2 veces la mediana de su etapa, o gastaron sin resultados</small></div>
-    <div class="card tbl" id="tRev"></div>
-    <div class="sec">Anuncios para escalar <small>activos, costo menor al 70% de la mediana y al menos 5 resultados</small></div>
-    <div class="card tbl" id="tEsc"></div>
-    <div class="sec">Fatiga <small>activos cuyo CTR de los últimos 7 días cayó más de 25% frente a los 7 anteriores</small></div>
-    <div class="card tbl" id="tFat"></div>
-    <div class="sec">Sin entrega <small>activos sin gasto en los últimos 3 días de datos</small></div>
-    <div class="card tbl" id="tSin"></div>
+  <section class="view vista-top" id="v-optim">
+    <p class="sec-note" style="margin-bottom:var(--space-4)">Reglas de revisión sobre el periodo elegido. Son sugerencias para decidir, no cambios en la cuenta. Costo por resultado: costo por registro en campañas de registro, costo por apuesta en las de apuesta.</p>
+    <section class="sec" style="padding-top:var(--space-8)"><div class="sec-h"><h2>Ritmo del mes</h2></div>
+      <div class="card tcard"><div class="tscroll" id="tRitmo"></div></div></section>
+    <section class="sec"><div class="sec-h"><h2>Anuncios para revisar o apagar</h2><p class="sec-note">Gastaron al menos US$ 40 y su costo supera 2 veces la mediana de su etapa, o gastaron sin resultados.</p></div>
+      <div class="card tcard"><div class="tscroll" id="tRev"></div></div></section>
+    <section class="sec"><div class="sec-h"><h2>Anuncios para escalar</h2><p class="sec-note">Activos, con costo menor al 70% de la mediana y al menos 5 resultados.</p></div>
+      <div class="card tcard"><div class="tscroll" id="tEsc"></div></div></section>
+    <section class="sec"><div class="sec-h"><h2>Fatiga</h2><p class="sec-note">Activos cuyo CTR de los últimos 7 días cayó más de 25% frente a los 7 anteriores.</p></div>
+      <div class="card tcard"><div class="tscroll" id="tFat"></div></div></section>
+    <section class="sec"><div class="sec-h"><h2>Sin entrega</h2><p class="sec-note">Activos sin gasto en los últimos 3 días de datos.</p></div>
+      <div class="card tcard"><div class="tscroll" id="tSin"></div></div></section>
   </section>
 
-  </div>
+  <footer class="ad-foot" style="margin-top:var(--space-16);padding:24px 0;border-top:1px solid var(--piedra);font-size:13px;color:var(--txt-suave)">Adcom · Brand Group</footer>
+</main>
+</div>
 </div>
 
+<dialog id="pvm" aria-labelledby="pvmT">
+  <div class="h"><div><b id="pvmT"></b><small id="pvmS"></small></div><button class="x" type="button" id="pvmX">Cerrar</button></div>
+  <div class="cuerpo"><span class="carga" id="pvmC">Cargando preview…</span></div>
+  <div class="pie" id="pvmP"></div>
+</dialog>
+
+<script src="../assets/ds/adcom-dash.js"></script>
 <script>
 const SID = '1bl81VFv_xabxCWt9_n3ZVymxoGd7OyLPIDfQgLSEryY';
 const GID_USUARIOS = 1248941480, GID_MENSUAL = 331046525;
@@ -248,9 +245,9 @@ async function cargar() {
 
 /* ---------- periodo ---------- */
 let P = { d1: '', d2: '' };
-function setPeriodo(d1, d2) { P = { d1, d2 }; $('#d1').value = d1; $('#d2').value = d2; render(); }
+function setPeriodo(d1, d2) { P = { d1, d2, quick: P.quick }; $('#d1').value = d1; $('#d2').value = d2; render(); }
 function quick(q) {
-  const fin = D.lastMeta;
+  const fin = D.lastMeta; P.quick = q; setTimeout(pintarEstado);
   const mesIni = fin.slice(0, 7) + '-01';
   if (q === 'mes') return setPeriodo(mesIni, fin);
   if (q === 'mesant') { const u = addDays(mesIni, -1); return setPeriodo(u.slice(0, 7) + '-01', u); }
@@ -268,13 +265,13 @@ const esPauta = p => /brand/i.test(p || '');
 
 function delta(a, b, inverso) {
   if (b == null || b === 0 || a == null) return '';
-  const d = a / b - 1;
+  const d = a / b - 1; if (Math.abs(d) < 0.005) return '';
   const bueno = inverso ? d < 0 : d > 0;
-  return ` <span class="${Math.abs(d) < 0.005 ? '' : bueno ? 'd-pos' : 'd-neg'}">${d > 0 ? '+' : ''}${(d * 100).toFixed(0)}%</span>`;
+  return ` <span class="${Math.abs(d) < 0.005 ? '' : bueno ? 'd-pos' : 'd-neg'}">${d > 0 ? '▲ +' : d < 0 ? '▼ ' : ''}${(d * 100).toFixed(0)}%</span>`;
 }
 
 /* ---------- vistas ---------- */
-function kpi(l, v, s) { return `<div class="card kpi"><div class="l">${l}</div><div class="v">${v}</div><div class="s">${s || ''}</div></div>`; }
+function kpi(l, v, s, fill) { return `<div class="stat"><div class="stat-l">${l}</div><div class="stat-n">${fill ? `<span class="ad-fill">${v}</span>` : v}</div><div class="stat-s">${s || ''}</div></div>`; }
 
 function vGeneral() {
   const [a1, a2] = periodoAnterior();
@@ -289,7 +286,7 @@ function vGeneral() {
   avisos.push('«Registros pixel» es lo que reporta Meta; «registros del cliente» son usuarios nuevos de la plataforma. No son el mismo número.');
   $('#avisoDatos').innerHTML = avisos.join('<br>');
   $('#kpis').innerHTML = [
-    kpi('Inversión Meta', usd(m.inv), 'vs periodo anterior' + delta(m.inv, mp.inv)),
+    kpi('Inversión Meta', usd(m.inv), 'vs periodo anterior' + delta(m.inv, mp.inv), true),
     kpi('Registros pixel', int(m.reg), 'costo ' + usd(div(m.inv, m.reg), 2) + delta(div(m.inv, m.reg), div(mp.inv, mp.reg), true)),
     kpi('Registros del cliente', int(regC), 'por fecha de registro' + (P.d2 > D.lastReg ? ' · hasta ' + fechaCorta(D.lastReg) : '') + (P.d2 <= D.lastReg ? delta(regC, regCp) : '')),
     kpi('FTD', int(ftd), 'por fecha del FTD' + (P.d2 > D.lastFtd ? ' · hasta ' + fechaCorta(D.lastFtd) : '') + (P.d2 <= D.lastFtd ? delta(ftd, ftdp) : '')),
@@ -302,16 +299,13 @@ function vGeneral() {
   const por = (arr, campo) => { const o = {}; arr.forEach(r => { o[r.f] = (o[r.f] || 0) + (campo ? r[campo] : r.n); }); return o; };
   const mi = por(meta, 'inv'), mr = por(meta, 'reg'), cr = por(D.regs), cf = por(D.ftds);
   const serie = (o, corte) => dias.map(d => (corte && d > corte) ? null : (o[d] || 0));
-  graf('chDia', {
-    type: 'bar',
-    data: { labels: dias.map(fechaCorta), datasets: [
-      { type: 'bar', label: 'Inversión (US$)', data: serie(mi), backgroundColor: 'rgba(5,5,5,.14)', yAxisID: 'y', order: 4 },
-      { type: 'line', label: 'Registros cliente', data: serie(cr, D.lastReg), borderColor: '#2a78d6', backgroundColor: '#2a78d6', yAxisID: 'y1', tension: .25, pointRadius: 2, spanGaps: false, order: 1 },
-      { type: 'line', label: 'FTD', data: serie(cf, D.lastFtd), borderColor: '#1baf7a', backgroundColor: '#1baf7a', yAxisID: 'y1', tension: .25, pointRadius: 2, spanGaps: false, order: 2 },
-      { type: 'line', label: 'Registros pixel', data: serie(mr), borderColor: '#eb6834', backgroundColor: '#eb6834', borderDash: [5, 4], yAxisID: 'y1', tension: .25, pointRadius: 0, order: 3 },
-    ] },
-    options: opcionesGraf('US$', 'Registros / FTD'),
-  });
+  const lbl = dias.map(fechaCorta);
+  graf('chInv', { type: 'bar', data: { labels: lbl, datasets: [{ label: 'Inversión (US$)', data: serie(mi), backgroundColor: ADC.c.sumi }] }, options: opcionesGraf('US$', false) });
+  graf('chReg', { type: 'line', data: { labels: lbl, datasets: [
+    { label: 'Registros del cliente', data: serie(cr, D.lastReg), borderColor: ADC.c.sumi, backgroundColor: ADC.c.sumi, tension: .25, pointRadius: dias.length > 40 ? 0 : 2, spanGaps: false },
+    { label: 'FTD', data: serie(cf, D.lastFtd), borderColor: ADC.c.ok, backgroundColor: ADC.c.ok, tension: .25, pointRadius: dias.length > 40 ? 0 : 2, spanGaps: false },
+    { label: 'Registros pixel', data: serie(mr), borderColor: ADC.c.meta, backgroundColor: ADC.c.meta, borderDash: [5, 4], tension: .25, pointRadius: 0 },
+  ] }, options: opcionesGraf('Personas', true) });
 
   // presupuesto por mes
   const meses = Object.keys(D.pres).filter(k => k <= D.lastMeta.slice(0, 7) || D.pres[k]).sort();
@@ -372,7 +366,7 @@ function vRegistros() {
   $('#tCohorte').innerHTML = `<table><tr><th>Mes de registro</th><th>Registros</th><th>FTD acumulado</th><th>% que hizo FTD</th><th>Mismo mes</th><th>+1 mes</th><th>+2 meses</th><th>+3 o más</th></tr>${kc.map(k => {
     const o = c[k], r = reg[k] || 0, parcial = k >= ultimo;
     return `<tr class="${parcial ? 'parcial' : ''}"><td>${mesTxt(k)}${parcial ? ' <span class="tag">en curso</span>' : ''}</td><td>${int(r)}</td><td>${int(o.tot)}</td><td class="heat" style="--p:${Math.min(100, div(o.tot, r) * 100 * 2.5)}%">${pct(div(o.tot, r))}</td><td>${int(o.l0)}</td><td>${int(o.l1)}</td><td>${int(o.l2)}</td><td>${int(o.l3)}</td></tr>`;
-  }).join('')}</table><div class="sec" style="margin:10px 0 0"><small>Mes de FTD = mes en que hizo su primer depósito. El detalle en días (cuántos días tardan) llega con la pestaña agregada.</small></div>`;
+  }).join('')}</table>`;
 
   $('#tCampReg').innerHTML = tablaCampanas(['Registro', 'Prueba Deportiva', 'Prueba Casino'], 'reg');
   cards('#adsReg', ['Registro', 'Prueba Deportiva', 'Prueba Casino'], 'reg', 6);
@@ -412,14 +406,15 @@ function estadoTxt(est) { return est === 'ACTIVE' ? ['Activo', 'act'] : est === 
 function cardAd(a, p) {
   const [et, cl] = estadoTxt(p ? p.estado : '');
   const res = resDe(a), lab = a.etapa === 'Apuesta' ? 'Apuestas' : 'Registros';
-  const img = p && p.imagen ? `<img loading="lazy" src="${esc(p.imagen)}" alt="">` : '<span class="t-mute">sin imagen</span>';
-  const btn = p && p.iframe ? `<button class="play" data-aid="${esc(a.aid)}">Ver preview</button>` : '';
-  return `<div class="card ad"><div class="pv" id="pv-${esc(a.aid)}">${img}${btn}</div>
-    <div><span class="badge ${cl}">${et}</span> <span class="badge">${esc(a.etapa)}</span></div>
-    <div class="nm">${esc(a.anuncio)}</div><div class="cp">${esc(a.camp)}</div>
+  const tiene = p && p.iframe;
+  const img = p && p.imagen ? `<img loading="lazy" decoding="async" referrerpolicy="no-referrer" src="${esc(p.imagen)}" alt="Pieza de ${esc(a.anuncio)}" onerror="this.replaceWith(Object.assign(document.createElement('span'),{className:'nada',textContent:'La imagen venció; abre el preview'}))">` : '<span class="nada">Sin imagen</span>';
+  const media = tiene ? `<button type="button" class="pv" data-aid="${esc(a.aid)}" aria-label="Ver preview de ${esc(a.anuncio)}">${img}<span class="ver">Ver preview ›</span></button>` : `<div class="pv" style="cursor:default">${img}</div>`;
+  return `<article class="ad">${media}<div class="cu">
+    <div class="tgs"><span class="badge ${cl}">${et}</span><span class="badge">${esc(a.etapa)}</span></div>
+    <div class="nm">${esc(a.anuncio).replace(/_/g, '_<wbr>')}</div><div class="cp">${esc(a.camp)}</div>
     <div class="m"><div><span>Inversión</span><b>${usd(a.inv)}</b></div><div><span>CTR</span><b>${pct(div(a.clk, a.imp))}</b></div>
     <div><span>${lab}</span><b>${int(res)}</b></div><div><span>Costo</span><b>${usd(div(a.inv, res), 2)}</b></div></div>
-    ${p && p.texto ? `<div class="tx">${esc(p.texto)}</div>` : ''}</div>`;
+    ${p && p.texto ? `<div class="tx">${esc(p.texto)}</div>` : ''}</div></article>`;
 }
 function cards(sel, etapas, res, n) {
   const pm = Object.fromEntries(prev.map(p => [p.aid, p]));
@@ -430,7 +425,7 @@ function vAnuncios() {
   const pm = Object.fromEntries(prev.map(p => [p.aid, p]));
   const st = statsAnuncios();
   const etapas = ['Todas', ...new Set(Object.values(st).map(a => a.etapa))];
-  const sel = $('#fEtapa'); if (!sel.options.length) { sel.innerHTML = etapas.map(e => `<option>${esc(e)}</option>`).join(''); sel.onchange = vAnuncios; }
+  const sel = $('#fEtapa'); if (!sel.options.length) { sel.innerHTML = etapas.map(e => `<option>${esc(e)}</option>`).join(''); sel.onchange = () => { vAnuncios.paginas = 1; vAnuncios(); }; }
   const est = $('#fEst').value, ord = $('#fOrd').value, fe = sel.value;
   // anuncios: los del periodo + los activos del catálogo de previews
   const ids = new Set(Object.keys(st)); prev.forEach(p => { if (est !== 'gasto' && (est === 'todos' || p.estado === 'ACTIVE')) ids.add(p.aid); });
@@ -439,14 +434,30 @@ function vAnuncios() {
   const crea = a => pm[a.aid]?.creado || '';
   l.sort((a, b) => ord === 'res' ? resDe(b) - resDe(a) : ord === 'ctr' ? (div(b.clk, b.imp) || 0) - (div(a.clk, a.imp) || 0) : ord === 'nuevo' ? crea(b).localeCompare(crea(a)) : b.inv - a.inv);
   $('#nAds').textContent = l.length + ' anuncios';
-  $('#adsAll').innerHTML = l.length ? l.slice(0, 120).map(a => cardAd(a, pm[a.aid])).join('') : '<div class="vacio">Sin anuncios con estos filtros.</div>';
+  const tope = Math.min(l.length, 24 * (vAnuncios.paginas || 1));
+  $('#adsAll').innerHTML = l.length ? l.slice(0, tope).map(a => cardAd(a, pm[a.aid])).join('') : '<div class="vacio">Sin anuncios con estos filtros.</div>';
+  $('#masAds').innerHTML = tope < l.length ? `<button class="tbtn" type="button" id="btnMas">Ver ${Math.min(24, l.length - tope)} más (${tope} de ${l.length})</button>` : '';
+  const bm = $('#btnMas'); if (bm) bm.onclick = () => { vAnuncios.paginas = (vAnuncios.paginas || 1) + 1; vAnuncios(); };
+}
+const dlg = document.getElementById('pvm');
+function abrirPreview(aid) {
+  const p = prev.find(x => x.aid === aid); if (!p || !p.iframe) return;
+  $('#pvmT').innerHTML = esc(p.anuncio || 'Preview').replace(/_/g, '_<wbr>'); $('#pvmS').textContent = [p.campana, p.conjunto].filter(Boolean).join(' · ');
+  const cuerpo = dlg.querySelector('.cuerpo'); cuerpo.querySelectorAll('iframe').forEach(f => f.remove());
+  const c = $('#pvmC'); c.style.display = ''; c.textContent = 'Cargando preview…';
+  const f = document.createElement('iframe'); f.title = 'Preview de ' + (p.anuncio || 'anuncio'); f.setAttribute('scrolling', 'yes'); f.referrerPolicy = 'no-referrer';
+  f.onload = () => { c.style.display = 'none'; };
+  setTimeout(() => { if (c.style.display !== 'none') c.textContent = 'Si no carga, abre el enlace de Meta (puede venció el preview; se renueva con la actualización diaria).'; }, 8000);
+  f.src = p.iframe; cuerpo.appendChild(f);
+  $('#pvmP').innerHTML = [p.preview ? `<a href="${esc(p.preview)}" target="_blank" rel="noopener">Abrir en Meta ›</a>` : '', p.publicacion ? `<a href="${esc(p.publicacion)}" target="_blank" rel="noopener">Ver publicación ›</a>` : '', p.destino ? `<a href="${esc(p.destino)}" target="_blank" rel="noopener">Destino ›</a>` : ''].join('');
+  dlg.showModal();
 }
 document.addEventListener('click', e => {
-  const b = e.target.closest('.play'); if (!b) return;
-  const p = prev.find(x => x.aid === b.dataset.aid); if (!p || !p.iframe) return;
-  const box = b.closest('.pv'); box.classList.add('on');
-  box.innerHTML = `<iframe src="${esc(p.iframe)}" scrolling="no" loading="lazy" title="Preview"></iframe>`;
+  const b = e.target.closest('.pv[data-aid]'); if (b) return abrirPreview(b.dataset.aid);
+  if (e.target === dlg) dlg.close();
 });
+$('#pvmX').onclick = () => dlg.close();
+dlg.addEventListener('close', () => { dlg.querySelectorAll('iframe').forEach(f => f.remove()); });
 
 /* ---------- optimización ---------- */
 function vOptim() {
@@ -464,7 +475,7 @@ function vOptim() {
     const c = st.filter(a => a.etapa === e && a.inv >= 20 && resDe(a) > 0).map(a => a.inv / resDe(a)).sort((x, y2) => x - y2);
     med[e] = c.length ? c[Math.floor(c.length / 2)] : null;
   });
-  const nombre = a => `<td class="n">${esc(a.anuncio)}<br><span class="t-mute" style="font-size:11px">${esc(a.camp)}</span></td>`;
+  const nombre = a => `<td class="n">${esc(a.anuncio)}<br><span class="sub">${esc(a.camp)}</span></td>`;
   const tabla = (filas, cols) => filas.length ? `<table><tr><th>Anuncio</th><th>Etapa</th><th>Estado</th><th>Inversión</th><th>Resultados</th><th>Costo</th><th>Mediana de la etapa</th>${cols || ''}</tr>${filas.join('')}</table>` : '<div class="vacio">Nada que marcar con las reglas actuales.</div>';
   const fila = (a, extra) => { const [et, cl] = estadoTxt(pm[a.aid]?.estado); return `<tr>${nombre(a)}<td>${esc(a.etapa)}</td><td><span class="badge ${cl}">${et}</span></td><td>${usd(a.inv)}</td><td>${int(resDe(a))}</td><td>${usd(div(a.inv, resDe(a)), 2)}</td><td>${usd(med[a.etapa], 2)}</td>${extra || ''}</tr>`; };
 
@@ -484,35 +495,54 @@ function vOptim() {
 }
 
 /* ---------- gráficos ---------- */
-function opcionesGraf(t1, t2) {
+function opcionesGraf(titulo, leyenda) {
   return { responsive: true, maintainAspectRatio: false, interaction: { mode: 'index', intersect: false },
-    plugins: { legend: { position: 'bottom', labels: { boxWidth: 10, font: { family: 'Poppins', size: 11 } } } },
-    scales: { x: { grid: { display: false }, ticks: { font: { size: 10 }, maxTicksLimit: 14 } },
-      y: { position: 'left', title: { display: true, text: t1, font: { size: 10 } }, grid: { color: 'rgba(5,5,5,.07)' }, beginAtZero: true },
-      y1: { position: 'right', title: { display: true, text: t2, font: { size: 10 } }, grid: { display: false }, beginAtZero: true } } };
+    plugins: { legend: { display: leyenda, position: 'bottom' } },
+    scales: { x: { grid: { display: false }, ticks: { maxTicksLimit: 12, maxRotation: 0 } },
+      y: { beginAtZero: true, title: { display: true, text: titulo }, grid: { color: ADC.c.piedra } } } };
 }
 function graf(id, cfg) { if (charts[id]) charts[id].destroy(); charts[id] = new Chart(document.getElementById(id), cfg); }
 
 /* ---------- arranque ---------- */
-function render() { vGeneral(); vRegistros(); vApuestas(); vAnuncios(); vOptim(); }
+function fixTables() {
+  document.querySelectorAll('.tscroll table').forEach(t => {
+    if (t.tHead) return; const tr = t.querySelector('tr'); if (!tr) return;
+    const th = t.createTHead(); th.appendChild(tr);
+  });
+}
+function render() { vGeneral(); vRegistros(); vApuestas(); vAnuncios(); vOptim(); fixTables(); if (window.ADC) ADC.accesibles(); }
 function vista(v) {
   document.querySelectorAll('.view').forEach(s => s.classList.toggle('on', s.id === 'v-' + v));
-  document.querySelectorAll('#nav a').forEach(a => a.classList.toggle('on', a.dataset.v === v));
+  document.querySelectorAll('#nav a').forEach(a => { const on = a.dataset.v === v; a.classList.toggle('active', on); on ? a.setAttribute('aria-current', 'true') : a.removeAttribute('aria-current'); });
+  document.body.classList.remove('menu-open');
   history.replaceState(null, '', '#' + v); window.scrollTo(0, 0);
 }
-document.querySelectorAll('#nav a').forEach(a => a.onclick = () => vista(a.dataset.v));
-document.querySelectorAll('.qb').forEach(b => b.onclick = () => quick(b.dataset.q));
-['d1', 'd2'].forEach(i => document.getElementById(i).onchange = () => { if ($('#d1').value && $('#d2').value) setPeriodo($('#d1').value, $('#d2').value); });
-['fEst', 'fOrd'].forEach(i => document.getElementById(i).onchange = vAnuncios);
+document.querySelectorAll('#nav a').forEach(a => { a.onclick = () => vista(a.dataset.v); a.onkeydown = e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); vista(a.dataset.v); } }; });
+document.querySelectorAll('.qbtn').forEach(b => b.onclick = () => quick(b.dataset.q));
+['d1', 'd2'].forEach(i => document.getElementById(i).onchange = () => { if ($('#d1').value && $('#d2').value) { P.quick = null; setPeriodo($('#d1').value, $('#d2').value); pintarEstado(); } });
+['fEst', 'fOrd'].forEach(i => document.getElementById(i).onchange = () => { vAnuncios.paginas = 1; vAnuncios(); fixTables(); });
 
-cargar().then(() => {
+function pintarEstado() {
+  const q = P.quick; document.querySelectorAll('.qbtn').forEach(b => b.classList.toggle('on', b.dataset.q === q));
+}
+function iniciar() {
   const act = D.ctrl.map(r => r[0] + ': ' + r[1] + ' ' + r[2]).join(' · ');
-  $('#upd').textContent = 'Meta: ' + (D.ctrl.find(r => r[0] === 'Anuncios por día')?.[2] || '–');
+  const cm = D.ctrl.find(r => r[0] === 'Anuncios por día');
+  $('#upd').textContent = 'Meta al día hasta ' + fechaCorta(D.lastMeta) + (cm ? ' · ' + cm[2] : '');
   $('#upd').title = act;
-  quick('mes');
-  const h = location.hash.slice(1); if (h && document.getElementById('v-' + h)) vista(h);
-  $('#carga').remove();
-}).catch(e => { $('#carga').innerHTML = 'No se pudo cargar la hoja.<br><small>' + esc(e.message) + '</small>'; console.error(e); });
+}
+
+function arrancar(primera) {
+  document.getElementById('loading').style.display = 'flex'; $('#ld-msg').textContent = 'Cargando datos…';
+  return cargar().then(() => {
+    iniciar();
+    if (primera || !P.d1) quick('mes'); else render();
+    if (primera) { const h = location.hash.slice(1); if (h && document.getElementById('v-' + h)) vista(h); }
+    document.getElementById('loading').style.display = 'none';
+  }).catch(e => { $('#ld-msg').textContent = 'No se pudo leer la hoja de Genius Bet. Prueba actualizar en un momento. (' + e.message + ')'; console.error(e); });
+}
+$('#btnRecargar').onclick = () => arrancar(false);
+arrancar(true);
 </script>
 </body>
 </html>
